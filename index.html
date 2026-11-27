@@ -129,7 +129,7 @@
         <button class="icon-button" id="close-dialog" type="button" aria-label="Close">×</button>
       </div>
       <label class="form-label" for="username-input">GitHub username</label>
-      <div class="input-wrap"><input id="username-input" name="username" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="e.g. octocat" required pattern="[A-Za-z0-9-]{1,39}" aria-describedby="form-error"><button class="button button-small" id="load-profile" type="submit">Load profile</button></div>
+      <div class="input-wrap"><input id="username-input" name="username" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="e.g. octocat or @octocat" required pattern="@?[A-Za-z0-9\x2D]{1,39}" aria-describedby="form-error"><button class="button button-small" id="load-profile" type="submit">Load profile</button></div>
       <p class="form-error" id="form-error" role="status"></p>
     </form>
   </dialog>
