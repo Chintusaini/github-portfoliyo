@@ -8,7 +8,7 @@ Open `index.html` in a browser and enter a GitHub username. The page fetches pub
 
 ## Publish with GitHub Pages
 
-1. Put `index.html` at the root of a GitHub repository (or configure Pages to publish this folder).
+1. Put `index.html`, `style.css`, and `script.js` together at the root of a GitHub repository (or configure Pages to publish this folder).
 2. In the repository, open **Settings → Pages** and choose the branch and folder to publish.
 3. Open the published site and enter your GitHub username. You can also share a link with `?user=your-username`.
 
